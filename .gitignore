@@ -1,0 +1,18 @@
+.DS_Store
+
+# Xcode user data
+xcuserdata/
+*.xcuserstate
+
+# SwiftPM / build output
+.build/
+.swiftpm/
+
+# Xcode derived and local build artifacts
+DerivedData/
+build/
+
+# Misc
+*.swp
+*.tmp
+
